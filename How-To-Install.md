@@ -1,0 +1,1 @@
+The simple installation process of tenant management system.
