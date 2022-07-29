@@ -23,7 +23,7 @@ if you want demo data run the following command.
 
 
 
-if you find any yarn error, type this command in terminal
+**_if you find any yarn error, type this command in terminal_**
 
 `yarn install --check-files`
 
